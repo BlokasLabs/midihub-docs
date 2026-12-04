@@ -6,7 +6,7 @@ This enables you to inspect the current setup, understand how a preset works, an
 
 ## Setting Up AI Tools in Midihub Editor
 
-AI Tools require an active Blokas Fam membership. Choose **Account -> Sign In** in Editor and complete sign-in in your browser, then return to Editor to confirm your status. Use **Account -> Manage Account** to manage your account details. See [Account](account.md) for more information.
+AI Tools require an active Midihub Fam membership. Choose **Account -> Sign In** in Editor and complete sign-in in your browser, then return to Editor to confirm your status. Use **Account -> Manage Account** to manage your account details. See [Account](account.md) for more information.
 
 Open Help -> Configure AI Tools...
 

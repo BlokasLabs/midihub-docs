@@ -7,7 +7,7 @@ The interface is based on intuitive Drag & Drop model. Every pipeline starts fro
 
 Using Midihub Editor with supported desktop AI clients can help you explore presets faster, inspect the current setup, understand how a preset works, and get assistance with building or refining processing pipelines. It can also make it easier to troubleshoot routing ideas, review parameter choices, and experiment with new preset structures without starting from scratch each time. See [AI Tools](ai-tools.md).
 
-You can use the Editor without signing in. AI Tools require an active Blokas Fam membership. See [Account](account.md) for more information.
+You can use the Editor without signing in. AI Tools require an active Midihub Fam membership. See [Account](account.md) for more information.
 
 <span class="blokas-editor-hide">
 

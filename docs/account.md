@@ -1,14 +1,10 @@
 # Account
 
-You can use Midihub Editor without signing in. [AI Tools](ai-tools.md) require signing in to an account with an active Blokas Fam membership.
+You can use Midihub Editor without signing in. [AI Tools](ai-tools.md) require signing in to an account with an active Midihub Fam membership.
 
 ## Account Status
 
-The status bar shows:
-
-- **Signed out**: no account is signed in on this computer.
-- **Signed in**: your account is signed in, but Blokas Fam features are not currently enabled. Choose **Account -> Manage Account** to check your memberships on the account management page.
-- **Blokas Fam**: your account is signed in and has access to Blokas Fam features, including AI Tools.
+The status bar shows **Signed out** until you sign in. Once signed in, it shows your membership name when available, or **Signed in** otherwise. Choose **Account -> Manage Account** to view your membership details.
 
 ## Account Menu
 
